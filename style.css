@@ -1,0 +1,21 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* Prevent horizontal scroll */
+    /* This is the key for the slow/smooth scrolling effect: */
+    scroll-behavior: smooth; 
+}
+
+.full-image-container {
+    width: 100vw;  /* Full Viewport Width */
+    height: auto;  /* Height determined by image content */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.full-width-image {
+    width: 100%; /* Image takes 100% of the screen width */
+    height: auto; /* Maintains the image's aspect ratio */
+    display: block; 
+}
